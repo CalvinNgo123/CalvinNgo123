@@ -5,7 +5,7 @@
 
 I'm an adaptable, hands-on engineer who enjoys building things from the ground up, understanding how systems work, and creating software that people actually use.
 
-My interests span software engineering, infrastructure, distributed systems, and platform engineering. I approach engineering with a product mindset, balancing functionality, security, performance, maintainability, and user experience.
+My interests span software engineering and platform engineering. I approach engineering with a product mindset, balancing functionality, security, performance, maintainability, and user experience. In my free time, I like to rock climb, learn new languages and play video games.
 
 I enjoy taking ideas from 0 to 1 and figuring things out along the way, no matter how challenging the problem gets.
 
@@ -18,6 +18,7 @@ I enjoy taking ideas from 0 to 1 and figuring things out along the way, no matte
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Infrastructure & Platform Engineering
 
@@ -34,6 +35,10 @@ I enjoy taking ideas from 0 to 1 and figuring things out along the way, no matte
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 ![Fluent Bit](https://img.shields.io/badge/Fluent_Bit-49BDA5?style=flat-square&logo=fluentbit&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-F5A800?style=for-the-badge&logo=grafana&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 
 ## 🧠 How I Approach Engineering
 
